@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>AquaTrack</title>
+</head>
+
+<body>
+    <section id="top">
+        <h1>Home</h1>
+    </section>
+    <main>
+        <h2 class="h5 border-bottom pb-2">Resumo do Lote Ativo (Viveiro 01)</h2>
+        
+        <div class="d-flex justify-content-around mb-4 text-center"> 
+            
+            <p class="p-2 border rounded bg-light flex-fill mx-1">
+                <span class="d-block text-muted small">Peso Médio</span>
+                <strong class="fs-5 text-primary">450 g</strong>
+            </p>
+
+            <p class="p-2 border rounded bg-light flex-fill mx-1">
+                <span class="d-block text-muted small">Dias de Cultivo</span>
+                <strong class="fs-5 text-primary">95</strong>
+            </p>
+            
+            <p class="p-2 border rounded bg-light flex-fill mx-1">
+                <span class="d-block text-muted small">Sobrevivência</span>
+                <strong class="fs-5 text-success">96%</strong>
+            </p>
+        </div>
+
+        <h2 class="h5 border-bottom pb-2 mt-3">⚠️ Qualidade da Água (Tempo Real)</h2>
+        
+        <div class="p-3 border rounded mb-4">
+            
+            <h3 class="h6">Oxigênio Dissolvido (OD): <span class="text-danger fw-bold">BAIXO</span></h3>
+            <p class="fs-4 mb-0">2.5 mg/L</p> 
+            <p class="text-muted small">Ideal: 5.0 - 8.0 mg/L</p>
+
+
+            <h3 class="h6 border-top pt-3">Temperatura: <span class="text-warning fw-bold">ATENÇÃO</span></h3>
+            <p class="fs-4 mb-0">29.8 °C</p>
+            <p class="text-muted small">Risco de estresse em 2 horas.</p>
+        </div>
+        
+        <h2 class="h5 border-bottom pb-2 mt-3">⚙️ Controle de Dispositivos</h2>
+        
+        <div class="p-3 border rounded mb-4">
+            <h3 class="h6">Bomba de Emergência (Água)</h3>
+            <p class="text-muted small">Acione manualmente em caso de emergência no OD.</p>
+            
+            <button id="bombaStatus" class="btn btn-lg btn-success w-100" onclick="toggleBomba()">
+                LIGADA (Ativa)
+            </button>
+            
+        </div>
+
+    </main>
+    <section id="bottom" class="text-bg-light p-3">
+        <ul>
+            <li><a href="/index.html"><img src="/img/icon/house.svg" alt=""></a></li>
+            <li><a href="/pages/stats.html"><img src="/img/icon/info-circle.svg" alt=""></a></li>
+            <li><a href="/pages/relatory.html"><img src="/img/icon/newspaper.svg" alt=""></a></li>
+            <li><a href="/pages/config.html"><img src="/img/icon/gear.svg" alt=""></a></li>
+        </ul>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

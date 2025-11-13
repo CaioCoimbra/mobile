@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>AquaTrack</title>
+</head>
+
+<body>
+    <section id="top">
+        <h1>Relatório</h1>
+    </section>
+    <main>
+        <div class="mb-3 p-3 border rounded">
+            <h5 class="h6">Fator de Conversão Alimentar (FCA)</h5>
+            <p class="fs-2 text-success">1.35</p>
+            <p class="text-muted">Meta: 1.40 | Início: 1.60</p>
+        </div>
+
+        <div class="mb-4 p-3 border rounded">
+            <h5 class="h6">Curva de Crescimento (Real vs. Alvo)</h5>
+            <span style="display: flex; justify-content: center; margin-top: 5vh;"><img
+                    style="max-width: 80vw; height: 30vh;" src="/img/curva.png" alt=""></span>
+        </div>
+        
+        <h2 class="h3 mb-3 border-bottom pb-2 mt-5">💧 Qualidade da Água Histórica</h2>
+        
+        <div class="mb-4 p-3 border rounded">
+            <h5 class="h6">Variação de Oxigênio Dissolvido e Temperatura</h5>
+            <span style="display: flex; justify-content: center; margin-top: 5vh;"><img
+                    style="max-width: 80vw; height: 30vh;" src="/img/grafico-variacao.png" alt=""></span>
+        </div>
+        
+        <h5 class="mt-2">Eventos Críticos Registrados</h5>
+        <ul class="list-group mb-4">
+            <li class="list-group-item list-group-item-danger">15/05/2025 - 04:15h: OD atingiu 1.5 mg/L. Aerador acionado.</li>
+            <li class="list-group-item list-group-item-warning">10/05/2025 - 13:00h: Temperatura subiu para 31°C. Risco de estresse.</li>
+        </ul>
+
+        <h2 class="h3 mb-3 border-bottom pb-2 mt-5">💰 Análise de Custos e Ração</h2>
+
+        <div class="mb-3 p-3 border rounded">
+            <h5 class="h6">Custo Médio por Kg (Custo de Produção)</h5>
+            <p class="fs-2 text-danger">R$ 9,25 / Kg</p>
+            <p class="text-muted">Total Gasto: R$ 12.450,00 | Previsão de Receita Bruta: R$ 16.000,00</p>
+        </div>
+
+        <div class="mb-3 p-3 border rounded">
+            <h5 class="h6">Distribuição Percentual dos Custos</h5>
+            <span style="display: flex; justify-content: center; margin-top: 5vh;"><img
+                    style="max-width: 80vw; height: 30vh;" src="/img/pie-chart-example.png" alt=""></span>
+        </div>
+    </main>
+    <section id="bottom" class="text-bg-light p-3">
+        <ul>
+            <li><a href="/index.html"><img src="/img/icon/house.svg" alt=""></a></li>
+            <li><a href="/pages/stats.html"><img src="/img/icon/info-circle.svg" alt=""></a></li>
+            <li><a href="/pages/relatory.html"><img src="/img/icon/newspaper.svg" alt=""></a></li>
+            <li><a href="/pages/config.html"><img src="/img/icon/gear.svg" alt=""></a></li>
+        </ul>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+
+</html>
